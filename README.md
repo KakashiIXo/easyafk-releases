@@ -1,0 +1,1 @@
+# easyafk-releases
