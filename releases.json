@@ -1,0 +1,47 @@
+{
+  "site": {
+    "discordInvite": "https://discord.gg/sUbT4vbPZ",
+    "githubRepo": "https://github.com/KakashiIXo/easyafk-releases",
+    "author": "Kakashi_l1te",
+    "authorDiscord": "@njiy_9999_75062"
+  },
+  "latest": "2.1.0",
+  "releases": [
+    {
+      "version": "2.1.0",
+      "versionCode": 21,
+      "date": "2026-12-22",
+      "size": "1.78 MB",
+      "minAndroid": "Android 7.0+ (API 24)",
+      "apkName": "EasyAFK-v2.1.0.apk",
+      "downloadUrl": "https://github.com/KakashiIXo/easyafk-releases/releases/download/v2.1.0/EasyAFK-v2.1.0.apk",
+      "sha256": "b76587f7558097edf7e0fcaeefa1287ac7987cfb2c5da48def20f445e8937438",
+      "summary": "Minecraft 26.2–26.4 support, typed version input, customizable startup command delay, and proxy transfer fix",
+      "changes": [
+        "Added Minecraft 26.2, 26.3, and 26.4 protocol support with single-version labels (new profiles default to 1.21.11)",
+        "Replaced the Profile Editor version dropdown with a typed version field, validation, and Detect version support",
+        "Fixed Commands-only console mode so server and command responses always stay visible while player chat is hidden",
+        "Fixed duplicate startup commands (such as /login) when transferred across proxy servers while keeping normal reconnect reruns",
+        "Added customizable per-profile Delay between commands (0–60 seconds, decimals allowed, default 1s)"
+      ]
+    },
+    {
+      "version": "2.0.0",
+      "versionCode": 20,
+      "date": "2026-12-20",
+      "size": "1.78 MB",
+      "minAndroid": "Android 7.0+ (API 24)",
+      "apkName": "EasyAFK-v2.0.0.apk",
+      "downloadUrl": "https://github.com/KakashiIXo/easyafk-releases/releases/download/v2.0.0/EasyAFK-v2.0.0.apk",
+      "sha256": "56a876678ad8bef40ebe718e8599c1b818ee0964f98a3ac6cc1540af6b17c466",
+      "summary": "Free and unlocked release with redesigned ink and signal-green interface, keep-alive pulse icon, and encrypted legacy token storage",
+      "changes": [
+        "Removed all license checks and bot caps; EasyAFK is free and unlocked from v2.0.0 onward",
+        "Redesigned UI around an ink and graphite palette with one signal-green accent (#4ADE96 dark/AMOLED, #0A6E4F light)",
+        "Added the keep-alive pulse A launcher icon with monochrome themed-icon support",
+        "Encrypted legacy per-profile token storage at rest with Android Keystore AES-GCM",
+        "Updated Terms of Service, Privacy Policy, and Third-Party Notices"
+      ]
+    }
+  ]
+}
