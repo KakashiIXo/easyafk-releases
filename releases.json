@@ -5,8 +5,26 @@
     "author": "Kakashi_l1te",
     "authorDiscord": "@njiy_9999_75062"
   },
-  "latest": "2.1.0",
+  "latest": "2.1.1",
   "releases": [
+    {
+      "version": "2.1.1",
+      "versionCode": 22,
+      "date": "2026-12-22",
+      "size": "1.83 MB",
+      "minAndroid": "Android 7.0+ (API 24)",
+      "apkName": "EasyAFK-v2.1.1.apk",
+      "downloadUrl": "https://github.com/KakashiIXo/easyafk-releases/releases/download/v2.1.1/EasyAFK-v2.1.1.apk",
+      "sha256": "704e439b15cbb251130f3f29aad5bebf04bf203e0747f3d6d576f15ce25ca5e0",
+      "summary": "Material You (M3 Expressive) UI overhaul with spring motion, reorganized Settings, and per-profile SRV/Proxy overrides",
+      "changes": [
+        "Redesigned UI with Material You (M3 Expressive) tonal roles across Dark, AMOLED, and Light themes, grouped card stacks, full edge-to-edge layout, and landscape support",
+        "Added spring-based animations and haptic press feedback with a Motion setting (Off, Minimal, Expressive) plus smoother tab and subscreen transitions",
+        "Reorganized Settings into 5 clean card groups with an Advanced screen for Network, Logging & memory, and Diagnostics",
+        "Added per-profile SRV lookup and SOCKS5/HTTP Proxy overrides in the Profile Editor (proxy passwords stay excluded from exports and backups), a 2–12 view distance slider, and pre-save server icon preview",
+        "Upgraded Console and Dashboard with a spring-animated Latest pill, commands-only hint, clear-log confirmation dialog, bulk-delete undo, and dismissible banners"
+      ]
+    },
     {
       "version": "2.1.0",
       "versionCode": 21,
@@ -16,13 +34,13 @@
       "apkName": "EasyAFK-v2.1.0.apk",
       "downloadUrl": "https://github.com/KakashiIXo/easyafk-releases/releases/download/v2.1.0/EasyAFK-v2.1.0.apk",
       "sha256": "b76587f7558097edf7e0fcaeefa1287ac7987cfb2c5da48def20f445e8937438",
-      "summary": "Minecraft 26.2–26.4 support, typed version input, customizable startup command delay, and proxy transfer fix",
+      "summary": "Added Minecraft 26.2–26.4 protocol support, typed version input, cleaner command-only console output, and per-profile startup command delay",
       "changes": [
-        "Added Minecraft 26.2, 26.3, and 26.4 protocol support with single-version labels (new profiles default to 1.21.11)",
-        "Replaced the Profile Editor version dropdown with a typed version field, validation, and Detect version support",
-        "Fixed Commands-only console mode so server and command responses always stay visible while player chat is hidden",
-        "Fixed duplicate startup commands (such as /login) when transferred across proxy servers while keeping normal reconnect reruns",
-        "Added customizable per-profile Delay between commands (0–60 seconds, decimals allowed, default 1s)"
+        "Added Minecraft 26.2, 26.3, and 26.4 protocol support; new profiles default to 1.21.11",
+        "Replaced the Profile Editor version dropdown with a typed version field, validation, and single-version Detect version",
+        "Fixed Console Commands-only mode to hide player chat while keeping server and command output visible",
+        "Fixed duplicate startup commands (like /login) when transferring across proxy servers",
+        "Added per-profile Delay between commands (0–60 sec, decimals supported, default 1s)"
       ]
     },
     {
