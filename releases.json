@@ -5,8 +5,25 @@
     "author": "Kakashi_l1te",
     "authorDiscord": "@njiy_9999_75062"
   },
-  "latest": "2.1.1",
+  "latest": "2.2.0",
   "releases": [
+    {
+      "version": "2.2.0",
+      "versionCode": 23,
+      "date": "2026-12-26",
+      "size": "2.49 MB",
+      "minAndroid": "Android 7.0+ (API 24)",
+      "apkName": "EasyAFK-v2.2.0.apk",
+      "downloadUrl": "https://github.com/KakashiIXo/easyafk-releases/releases/download/v2.2.0/EasyAFK-v2.2.0.apk",
+      "sha256": "9124a7364dd6ccd28c5ed8cc9797eac499f15b97454e61c93355073340491738",
+      "summary": "Added per-profile Auto Eat and vanilla Physics simulation for Minecraft 1.13–26.4, plus a new Behaviour card in the Profile Editor",
+      "changes": [
+        "Added per-profile Auto Eat (Minecraft 1.13–26.4) with a configurable hunger threshold (1–19, default 14) that eats the best food from anywhere in your inventory",
+        "Added per-profile vanilla Physics simulation (Minecraft 1.13–26.4) covering gravity, collisions, step-up, knockback, explosions, water/lava flow, bubble columns, cobwebs, ladders/vines, slime/honey, soul sand, and ice friction",
+        "Physics replaces Auto Jump while enabled; Minecraft 1.8–1.12 profiles remain teleport-only with an in-editor note",
+        "Added a new Behaviour card in the Profile Editor for Auto Eat and Physics controls, and renamed the existing card to Chat and startup"
+      ]
+    },
     {
       "version": "2.1.1",
       "versionCode": 22,
