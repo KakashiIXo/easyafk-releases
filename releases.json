@@ -5,21 +5,22 @@
     "author": "Kakashi_l1te",
     "authorDiscord": "@njiy_9999_75062"
   },
-  "latest": "2.2.0",
+  "latest": "2.3.0",
   "releases": [
     {
-      "version": "2.2.0",
-      "versionCode": 23,
-      "date": "2026-12-26",
-      "size": "2.49 MB",
+      "version": "2.3.0",
+      "versionCode": 25,
+      "date": "2026-12-29",
+      "size": "2.50 MB",
       "minAndroid": "Android 7.0+ (API 24)",
-      "apkName": "EasyAFK-v2.2.0.apk",
-      "downloadUrl": "https://github.com/KakashiIXo/easyafk-releases/releases/download/v2.2.0/EasyAFK-v2.2.0.apk",
-      "sha256": "9124a7364dd6ccd28c5ed8cc9797eac499f15b97454e61c93355073340491738",
-      "summary": "Added per-profile Auto Eat and vanilla Physics simulation for Minecraft 1.13–26.4, plus a new Behaviour card in the Profile Editor",
+      "apkName": "EasyAFK-v2.3.0.apk",
+      "downloadUrl": "https://github.com/KakashiIXo/easyafk-releases/releases/download/v2.3.0/EasyAFK-v2.3.0.apk",
+      "sha256": "495eb57f1a7d89b5f9ed8991138117fa8e4f0625da2281ea253ba9ca040dc253",
+      "summary": "Added per-profile Auto Eat, vanilla Physics & Movement simulation, and Auto Respawn for Minecraft 1.13–26.4",
       "changes": [
-        "Added per-profile Auto Eat (Minecraft 1.13–26.4) with a configurable hunger threshold (1–19, default 14) that eats the best food from anywhere in your inventory",
-        "Added per-profile vanilla Physics simulation (Minecraft 1.13–26.4) covering gravity, collisions, step-up, knockback, explosions, water/lava flow, bubble columns, cobwebs, ladders/vines, slime/honey, soul sand, and ice friction",
+        "Added per-profile Auto Eat (Minecraft 1.13–26.4, off by default) with a configurable hunger threshold (1–19, default 14) that eats the best food from anywhere in your inventory",
+        "Added per-profile vanilla Physics & Movement (Minecraft 1.13–26.4, off by default) with full gravity, collisions, step-up, knockback, explosions, water/lava currents, bubble columns, cobwebs, ladders/vines, slime/honey, soul sand, and ice friction",
+        "Added Auto Respawn (Minecraft 1.13–26.4, on by default) with a global toggle in Settings → Bot defaults and per-profile overrides in the Profile Editor",
         "Physics replaces Auto Jump while enabled; Minecraft 1.8–1.12 profiles remain teleport-only with an in-editor note",
         "Added a new Behaviour card in the Profile Editor for Auto Eat and Physics controls, and renamed the existing card to Chat and startup"
       ]
